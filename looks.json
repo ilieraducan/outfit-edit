@@ -83,6 +83,9 @@
     "name": "Sparkling Evening Clutch Purse",
     "img": "https://i.pinimg.com/originals/ba/57/78/ba5778f499f64fb8b2edb816982be75a.jpg"
    }
+  ],
+  "promoted": [
+   "2026-12-03"
   ]
  },
  {
@@ -255,6 +258,52 @@
   ],
   "promoted": [
    "2026-12-02"
+  ]
+ },
+ {
+  "slug": "black-and-gold-nye-party",
+  "name": "Black and Gold NYE Party",
+  "board": "New Year's Eve Outfits",
+  "lead": "New Year's Eve outfit idea in black and gold: a black velvet long-sleeve dress, a cozy faux fur wrap, gold strappy heels, a golden glitter clutch and chunky gold knot earrings.",
+  "hero": "https://i.pinimg.com/originals/3d/d9/b9/3dd9b993712aa41b82cfbe5833285cb4.jpg",
+  "alt": "New Year's Eve outfit collage: black velvet long-sleeve dress, black faux fur wrap, gold strappy heels, gold glitter clutch and chunky gold knot earrings.",
+  "pin_title": "New Year's Eve Outfit Idea: Black Velvet Dress + Gold Accents | NYE Party Outfit",
+  "pin_desc": "New Year's Eve outfit idea for women: a black velvet long-sleeve dress, a cozy faux fur wrap, gold strappy heels, a golden glitter clutch and chunky gold knot earrings. Shop every piece at the link. New Year's Eve outfit ideas, NYE party outfit, New Years Eve outfits women, sparkly party outfit, black and gold outfit. #ad As an Amazon Associate I earn from qualifying purchases.",
+  "date": "2026-12-03",
+  "items": [
+   {
+    "role": "Velvet dress",
+    "asin": "B0F9Y577R2",
+    "name": "Simplee Women's Long Sleeve Velvet Dress",
+    "img": "https://m.media-amazon.com/images/I/71H2-VgZ2BL._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Faux fur wrap",
+    "asin": "B07JGRYNZM",
+    "name": "Olbye Women's Faux Fur Shawl Wrap",
+    "img": "https://m.media-amazon.com/images/I/51IVHcR4WBL._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Strappy heels",
+    "asin": "B0C2V3FLMD",
+    "name": "Mostrin Women's Strappy Lace-Up Heels",
+    "img": "https://m.media-amazon.com/images/I/61lZsyiN02L._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Glitter clutch",
+    "asin": "B07J67B92V",
+    "name": "Golden Glitter Pleated Evening Clutch",
+    "img": "https://m.media-amazon.com/images/I/81jrcWVDAvL._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Gold earrings",
+    "asin": "B0D545WNXD",
+    "name": "Chunky Gold Knot Statement Earrings",
+    "img": "https://m.media-amazon.com/images/I/61dgxbgEyXL._AC_SL1000_.jpg"
+   }
+  ],
+  "promoted": [
+   "2026-12-03"
   ]
  }
 ]
