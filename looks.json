@@ -257,7 +257,8 @@
    }
   ],
   "promoted": [
-   "2026-12-02"
+   "2026-12-02",
+   "2026-12-04"
   ]
  },
  {
@@ -304,6 +305,52 @@
   ],
   "promoted": [
    "2026-12-03"
+  ]
+ },
+ {
+  "slug": "cozy-gift-set-for-him",
+  "name": "Cozy Gift Set for Him",
+  "board": "Gift Ideas for Him Under $50",
+  "lead": "Cozy Christmas gift ideas for him, every piece under $50: memory foam moccasin slippers, a classic Carhartt beanie, sheepskin leather gloves, a slim RFID leather wallet and a vintage Casio digital watch. Gift the whole set or pick his favorite.",
+  "hero": "https://i.pinimg.com/originals/7a/f6/a3/7af6a3d2398691d0cdeb5f7a62cef724.jpg",
+  "alt": "Cozy gift set for him collage: brown sherpa-lined moccasin slippers, navy Carhartt beanie, black leather gloves, black slim leather wallet and silver Casio digital watch.",
+  "pin_title": "Gift Ideas for Him Under $50: Cozy Christmas Gift Set for Men",
+  "pin_desc": "Cozy Christmas gift ideas for him, every piece under $50: memory foam moccasin slippers, a Carhartt beanie, sheepskin leather gloves, a slim RFID leather wallet and a vintage Casio watch. Great gifts for a boyfriend, husband, dad or brother. Shop every piece at the link. Gifts for him under $50, Christmas gifts for men, stocking stuffers for him, cozy gifts for men. #ad As an Amazon Associate I earn from qualifying purchases.",
+  "date": "2026-12-04",
+  "items": [
+   {
+    "role": "Moccasin slippers",
+    "asin": "B07MX3GDSW",
+    "name": "Zigzagger Men's Memory Foam Moccasin Slippers",
+    "img": "https://m.media-amazon.com/images/I/61zJEtCKjHL._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Watch cap beanie",
+    "asin": "B002G9UDXW",
+    "name": "Carhartt Iconic Watch Cap Beanie",
+    "img": "https://m.media-amazon.com/images/I/91-hqa+m7wL._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Leather gloves",
+    "asin": "B0B519W52V",
+    "name": "BISON DENIM Sheepskin Leather Winter Gloves",
+    "img": "https://m.media-amazon.com/images/I/71vv968CPzL._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Slim wallet",
+    "asin": "B09M3Z63QP",
+    "name": "RUNBOX Slim RFID Leather Bifold Wallet",
+    "img": "https://m.media-amazon.com/images/I/71CHmL6xZqL._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Digital watch",
+    "asin": "B005JVP2NU",
+    "name": "Casio A158WA Vintage Digital Watch",
+    "img": "https://m.media-amazon.com/images/I/71aRtipSZoL._AC_SL1000_.jpg"
+   }
+  ],
+  "promoted": [
+   "2026-12-04"
   ]
  }
 ]
