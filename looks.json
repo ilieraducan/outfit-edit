@@ -350,7 +350,48 @@
    }
   ],
   "promoted": [
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-05"
+  ]
+ },
+ {
+  "slug": "glam-gift-set-for-her",
+  "name": "Glam Gift Set for Her",
+  "board": "Gift Ideas for Her",
+  "lead": "Glam Christmas gift ideas for her: a silky satin pajama set, a soft faux fur wrap, a gold glitter evening clutch and chunky gold knot earrings. Gift the whole set or pick her favorite piece.",
+  "hero": "https://i.pinimg.com/originals/bb/68/a5/bb68a501e5c5e98d12f49622250413b6.jpg",
+  "alt": "Glam gift set for her collage: red satin pajama set, black faux fur wrap, gold glitter clutch and chunky gold knot earrings.",
+  "pin_title": "Glam Christmas Gift Ideas for Her: Satin Pajamas, Faux Fur Wrap & Gold Jewelry",
+  "pin_desc": "Glam Christmas gift ideas for her: silky satin pajamas, a faux fur wrap, a gold glitter clutch and chunky gold earrings. Shop every piece at the link. Christmas gifts for her, gift ideas for women, glam gifts for wife or girlfriend, holiday gift guide for her, luxe-looking gifts on a budget. #ad As an Amazon Associate I earn from qualifying purchases.",
+  "date": "2026-12-05",
+  "items": [
+   {
+    "role": "Satin pajama set",
+    "asin": "B089F1LJZ4",
+    "name": "SWOMOG Women's Silk Satin Pajama Set",
+    "img": "https://m.media-amazon.com/images/I/711OF-X5ZFL._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Faux fur wrap",
+    "asin": "B07JGRYNZM",
+    "name": "Olbye Women's Faux Fur Shawl Wrap",
+    "img": "https://m.media-amazon.com/images/I/51IVHcR4WBL._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Glitter clutch",
+    "asin": "B07J67B92V",
+    "name": "Golden Glitter Pleated Evening Clutch",
+    "img": "https://m.media-amazon.com/images/I/81jrcWVDAvL._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Gold earrings",
+    "asin": "B0D545WNXD",
+    "name": "Chunky Gold Knot Statement Earrings",
+    "img": "https://m.media-amazon.com/images/I/61dgxbgEyXL._AC_SL1000_.jpg"
+   }
+  ],
+  "promoted": [
+   "2026-12-05"
   ]
  }
 ]
