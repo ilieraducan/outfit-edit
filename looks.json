@@ -14,31 +14,36 @@
     "role": "Puffer jacket",
     "asin": "B07PY4VQLP",
     "name": "Amazon Essentials Women's Heavyweight Hooded Puffer Coat",
-    "img": "https://i.pinimg.com/originals/8f/4d/19/8f4d19b1cd3197f6e36352ad762de7fd.jpg"
+    "img": "https://i.pinimg.com/originals/8f/4d/19/8f4d19b1cd3197f6e36352ad762de7fd.jpg",
+    "q": "women's hooded puffer coat"
    },
    {
     "role": "Chunky sweater",
     "asin": "B0D9RPX853",
     "name": "Trendy Queen Oversized Cable Knit Sweater",
-    "img": "https://i.pinimg.com/originals/51/34/e5/5134e5eefd10b30135bf3886b7c50a90.jpg"
+    "img": "https://i.pinimg.com/originals/51/34/e5/5134e5eefd10b30135bf3886b7c50a90.jpg",
+    "q": "women's oversized cable knit sweater"
    },
    {
     "role": "Straight jeans",
     "asin": "B0DT63VW3J",
     "name": "High Waisted Straight Leg Jeans",
-    "img": "https://i.pinimg.com/originals/fa/50/e3/fa50e34dd7ee9c5dd60e5d318d7ec0ec.jpg"
+    "img": "https://i.pinimg.com/originals/fa/50/e3/fa50e34dd7ee9c5dd60e5d318d7ec0ec.jpg",
+    "q": "women's high waisted straight leg jeans"
    },
    {
     "role": "Snow boots",
     "asin": "B09ZLHQ3LX",
     "name": "DREAM PAIRS Women's Winter Snow Boots",
-    "img": "https://i.pinimg.com/originals/69/0d/32/690d329c309e5c18b620a50d36b85837.jpg"
+    "img": "https://i.pinimg.com/originals/69/0d/32/690d329c309e5c18b620a50d36b85837.jpg",
+    "q": "women's waterproof snow boots"
    },
    {
     "role": "Beanie + scarf set",
     "asin": "B0CC2PB9WC",
     "name": "Winter Beanie, Scarf & Gloves Set",
-    "img": "https://i.pinimg.com/originals/3b/89/75/3b89754b96e98c81c5085be21b037de5.jpg"
+    "img": "https://i.pinimg.com/originals/3b/89/75/3b89754b96e98c81c5085be21b037de5.jpg",
+    "q": "women's beanie scarf gloves set"
    }
   ],
   "promoted": [
@@ -60,31 +65,36 @@
     "role": "Sequin top",
     "asin": "B0C2VGXBLL",
     "name": "GRACE KARIN Sparkly Sequin Party Top",
-    "img": "https://i.pinimg.com/originals/64/6b/ab/646bab22ef07e575350d78d427dd6139.jpg"
+    "img": "https://i.pinimg.com/originals/64/6b/ab/646bab22ef07e575350d78d427dd6139.jpg",
+    "q": "women's sparkly sequin party top"
    },
    {
     "role": "Satin midi skirt",
     "asin": "B08TLWZZGQ",
     "name": "Women's Satin A-Line Midi Skirt",
-    "img": "https://i.pinimg.com/originals/fa/58/43/fa5843c1437c7c9c8aed4648d89a17f1.jpg"
+    "img": "https://i.pinimg.com/originals/fa/58/43/fa5843c1437c7c9c8aed4648d89a17f1.jpg",
+    "q": "women's satin midi skirt"
    },
    {
     "role": "Faux fur jacket",
     "asin": "B0FF5FJ5JG",
     "name": "Amazon Essentials Cropped Faux Fur Jacket",
-    "img": "https://i.pinimg.com/originals/3d/13/f8/3d13f80ee399c3023169334a4557f8db.jpg"
+    "img": "https://i.pinimg.com/originals/3d/13/f8/3d13f80ee399c3023169334a4557f8db.jpg",
+    "q": "women's cropped faux fur jacket"
    },
    {
     "role": "Block heel pumps",
     "asin": "B0C3KXTNN9",
     "name": "DREAM PAIRS Block Heel Pumps",
-    "img": "https://i.pinimg.com/originals/c7/dc/10/c7dc103d0b4b98b6a6074149fa6dd410.jpg"
+    "img": "https://i.pinimg.com/originals/c7/dc/10/c7dc103d0b4b98b6a6074149fa6dd410.jpg",
+    "q": "women's block heel pumps"
    },
    {
     "role": "Sparkly clutch",
     "asin": "B07767XFVG",
     "name": "Sparkling Evening Clutch Purse",
-    "img": "https://i.pinimg.com/originals/ba/57/78/ba5778f499f64fb8b2edb816982be75a.jpg"
+    "img": "https://i.pinimg.com/originals/ba/57/78/ba5778f499f64fb8b2edb816982be75a.jpg",
+    "q": "sparkly evening clutch purse"
    }
   ],
   "promoted": [
@@ -108,25 +118,29 @@
     "role": "Knit lounge set",
     "asin": "B0FJC86QJN",
     "name": "LILLUSORY 2-Piece Knit Lounge Set",
-    "img": "https://i.pinimg.com/originals/12/e8/74/12e87405800af47a506d94dd1ddaf9cb.jpg"
+    "img": "https://i.pinimg.com/originals/12/e8/74/12e87405800af47a506d94dd1ddaf9cb.jpg",
+    "q": "women's 2 piece knit lounge set"
    },
    {
     "role": "Sherpa jacket",
     "asin": "B0869BMMT2",
     "name": "Amazon Essentials Sherpa-Lined Fleece Zip Hoodie",
-    "img": "https://i.pinimg.com/originals/12/98/e6/1298e6cea49dfcda944127cd9d9c64ef.jpg"
+    "img": "https://i.pinimg.com/originals/12/98/e6/1298e6cea49dfcda944127cd9d9c64ef.jpg",
+    "q": "women's sherpa lined zip hoodie"
    },
    {
     "role": "White sneakers",
     "asin": "B000AP3BRY",
     "name": "Reebok Princess Classic Sneakers",
-    "img": "https://i.pinimg.com/originals/fd/82/95/fd82954129a5a456c5ee4f2bdb515a3d.jpg"
+    "img": "https://i.pinimg.com/originals/fd/82/95/fd82954129a5a456c5ee4f2bdb515a3d.jpg",
+    "q": "women's classic white sneakers"
    },
    {
     "role": "Travel tote",
     "asin": "B0B6VN9LLR",
     "name": "BAGSMART Foldable Tote Bag with Zipper",
-    "img": "https://i.pinimg.com/originals/44/07/9d/44079df17da540d37977cc246de6459b.jpg"
+    "img": "https://i.pinimg.com/originals/44/07/9d/44079df17da540d37977cc246de6459b.jpg",
+    "q": "foldable travel tote bag with zipper"
    }
   ],
   "promoted": [
@@ -148,31 +162,36 @@
     "role": "Long wool coat",
     "asin": "B07PDFZ3CG",
     "name": "Jenkoon Women's Long Wool Blend Coat",
-    "img": "https://i.pinimg.com/originals/d3/9b/84/d39b8472ed6e3f57daefc958e5525564.jpg"
+    "img": "https://i.pinimg.com/originals/d3/9b/84/d39b8472ed6e3f57daefc958e5525564.jpg",
+    "q": "women's long wool blend coat"
    },
    {
     "role": "Cable turtleneck",
     "asin": "B07QB4QB2Y",
     "name": "Amazon Essentials Cable Knit Turtleneck Sweater",
-    "img": "https://i.pinimg.com/originals/05/3a/7e/053a7eae3d46f63c8476986889621b77.jpg"
+    "img": "https://i.pinimg.com/originals/05/3a/7e/053a7eae3d46f63c8476986889621b77.jpg",
+    "q": "women's cable knit turtleneck sweater"
    },
    {
     "role": "Wide leg trousers",
     "asin": "B0DN67RR2Z",
     "name": "BTFBM Wide Leg Dress Pants",
-    "img": "https://i.pinimg.com/originals/0e/6e/7c/0e6e7ce359484acd8f3f791807f5a717.jpg"
+    "img": "https://i.pinimg.com/originals/0e/6e/7c/0e6e7ce359484acd8f3f791807f5a717.jpg",
+    "q": "women's wide leg dress pants"
    },
    {
     "role": "Chunky loafers",
     "asin": "B0CP5MZZ86",
     "name": "DREAM PAIRS Chunky Loafers",
-    "img": "https://i.pinimg.com/originals/f9/00/50/f900506d38c8f67209360672a8d52d4f.jpg"
+    "img": "https://i.pinimg.com/originals/f9/00/50/f900506d38c8f67209360672a8d52d4f.jpg",
+    "q": "women's chunky loafers"
    },
    {
     "role": "Shoulder bag",
     "asin": "B0DKMQ7958",
     "name": "KKXIU Hobo Shoulder Bag",
-    "img": "https://i.pinimg.com/originals/77/c0/4d/77c04d9e97627e947933473e8b385b75.jpg"
+    "img": "https://i.pinimg.com/originals/77/c0/4d/77c04d9e97627e947933473e8b385b75.jpg",
+    "q": "women's hobo shoulder bag"
    }
   ],
   "promoted": [
@@ -194,31 +213,36 @@
     "role": "Sherpa shirt jacket",
     "asin": "B07RWBVZB3",
     "name": "Wrangler Authentics Sherpa Lined Shirt Jacket",
-    "img": "https://i.pinimg.com/originals/42/a7/c4/42a7c424c60d01dcff9850b3f168bd9f.jpg"
+    "img": "https://i.pinimg.com/originals/42/a7/c4/42a7c424c60d01dcff9850b3f168bd9f.jpg",
+    "q": "men's sherpa lined shirt jacket"
    },
    {
     "role": "Waffle henley",
     "asin": "B093X6W631",
     "name": "Amazon Essentials Waffle Henley",
-    "img": "https://i.pinimg.com/originals/fa/3d/a8/fa3da8fa5e2b13b6a5a6d0547dac7797.jpg"
+    "img": "https://i.pinimg.com/originals/fa/3d/a8/fa3da8fa5e2b13b6a5a6d0547dac7797.jpg",
+    "q": "men's waffle knit henley"
    },
    {
     "role": "Slim jeans",
     "asin": "B09K125KBJ",
     "name": "Levi Strauss Signature Gold Slim Fit Jeans",
-    "img": "https://i.pinimg.com/originals/e6/a4/76/e6a4766bcf31167ced02e58eb41a703a.jpg"
+    "img": "https://i.pinimg.com/originals/e6/a4/76/e6a4766bcf31167ced02e58eb41a703a.jpg",
+    "q": "men's slim fit jeans"
    },
    {
     "role": "Chelsea boots",
     "asin": "B06XTX1S4N",
     "name": "Bruno Marc Classic Chelsea Boots",
-    "img": "https://i.pinimg.com/originals/e4/65/e0/e465e0af3c53dc8dbe11fd8bca64f07a.jpg"
+    "img": "https://i.pinimg.com/originals/e4/65/e0/e465e0af3c53dc8dbe11fd8bca64f07a.jpg",
+    "q": "men's chelsea boots"
    },
    {
     "role": "Beanie",
     "asin": "B002G9UDXW",
     "name": "Carhartt Iconic Watch Cap Beanie",
-    "img": "https://i.pinimg.com/originals/44/33/ce/4433ce253325c7f848abd6f06a871289.jpg"
+    "img": "https://i.pinimg.com/originals/44/33/ce/4433ce253325c7f848abd6f06a871289.jpg",
+    "q": "men's knit watch cap beanie"
    }
   ],
   "promoted": [
@@ -243,31 +267,36 @@
     "role": "Satin pajama set",
     "asin": "B089F1LJZ4",
     "name": "SWOMOG Women's Silk Satin Pajama Set",
-    "img": "https://m.media-amazon.com/images/I/711OF-X5ZFL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/711OF-X5ZFL._AC_SL1000_.jpg",
+    "q": "women's satin pajama set"
    },
    {
     "role": "Fuzzy slippers",
     "asin": "B0BYNYWKC7",
     "name": "EverFoams Women's Fuzzy Memory Foam Slippers",
-    "img": "https://m.media-amazon.com/images/I/71yhTG8TNrL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/71yhTG8TNrL._AC_SL1000_.jpg",
+    "q": "women's fuzzy memory foam slippers"
    },
    {
     "role": "Blanket scarf",
     "asin": "B07G45ZB3Z",
     "name": "FURTALK Soft Winter Blanket Scarf",
-    "img": "https://m.media-amazon.com/images/I/71eV-yiN7mL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/71eV-yiN7mL._AC_SL1000_.jpg",
+    "q": "women's soft blanket scarf"
    },
    {
     "role": "Gold hoop set",
     "asin": "B09GY75W7Y",
     "name": "adoyi 9 Pairs Gold Hoop Earrings Set",
-    "img": "https://m.media-amazon.com/images/I/81a3BG2MmsL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/81a3BG2MmsL._AC_SL1000_.jpg",
+    "q": "gold hoop earrings set"
    },
    {
     "role": "Touchscreen gloves",
     "asin": "B077MH1HLL",
     "name": "Achiou Touchscreen Knit Winter Gloves",
-    "img": "https://m.media-amazon.com/images/I/81BoBJlPHRL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/81BoBJlPHRL._AC_SL1000_.jpg",
+    "q": "women's touchscreen knit gloves"
    }
   ],
   "promoted": [
@@ -292,31 +321,36 @@
     "role": "Velvet dress",
     "asin": "B0F9Y577R2",
     "name": "Simplee Women's Long Sleeve Velvet Dress",
-    "img": "https://m.media-amazon.com/images/I/71H2-VgZ2BL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/71H2-VgZ2BL._AC_SL1000_.jpg",
+    "q": "women's long sleeve velvet dress"
    },
    {
     "role": "Faux fur wrap",
     "asin": "B07JGRYNZM",
     "name": "Olbye Women's Faux Fur Shawl Wrap",
-    "img": "https://m.media-amazon.com/images/I/51IVHcR4WBL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/51IVHcR4WBL._AC_SL1000_.jpg",
+    "q": "women's faux fur shawl wrap"
    },
    {
     "role": "Strappy heels",
     "asin": "B0C2V3FLMD",
     "name": "Mostrin Women's Strappy Lace-Up Heels",
-    "img": "https://m.media-amazon.com/images/I/61lZsyiN02L._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/61lZsyiN02L._AC_SL1000_.jpg",
+    "q": "women's strappy heels"
    },
    {
     "role": "Glitter clutch",
     "asin": "B07J67B92V",
     "name": "Golden Glitter Pleated Evening Clutch",
-    "img": "https://m.media-amazon.com/images/I/81jrcWVDAvL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/81jrcWVDAvL._AC_SL1000_.jpg",
+    "q": "gold glitter evening clutch"
    },
    {
     "role": "Gold earrings",
     "asin": "B0D545WNXD",
     "name": "Chunky Gold Knot Statement Earrings",
-    "img": "https://m.media-amazon.com/images/I/61dgxbgEyXL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/61dgxbgEyXL._AC_SL1000_.jpg",
+    "q": "chunky gold statement earrings"
    }
   ],
   "promoted": [
@@ -341,31 +375,36 @@
     "role": "Moccasin slippers",
     "asin": "B07MX3GDSW",
     "name": "Zigzagger Men's Memory Foam Moccasin Slippers",
-    "img": "https://m.media-amazon.com/images/I/61zJEtCKjHL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/61zJEtCKjHL._AC_SL1000_.jpg",
+    "q": "men's memory foam moccasin slippers"
    },
    {
     "role": "Watch cap beanie",
     "asin": "B002G9UDXW",
     "name": "Carhartt Iconic Watch Cap Beanie",
-    "img": "https://m.media-amazon.com/images/I/91-hqa+m7wL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/91-hqa+m7wL._AC_SL1000_.jpg",
+    "q": "men's knit watch cap beanie"
    },
    {
     "role": "Leather gloves",
     "asin": "B0B519W52V",
     "name": "BISON DENIM Sheepskin Leather Winter Gloves",
-    "img": "https://m.media-amazon.com/images/I/71vv968CPzL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/71vv968CPzL._AC_SL1000_.jpg",
+    "q": "men's leather winter gloves"
    },
    {
     "role": "Slim wallet",
     "asin": "B09M3Z63QP",
     "name": "RUNBOX Slim RFID Leather Bifold Wallet",
-    "img": "https://m.media-amazon.com/images/I/71CHmL6xZqL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/71CHmL6xZqL._AC_SL1000_.jpg",
+    "q": "men's slim rfid leather wallet"
    },
    {
     "role": "Digital watch",
     "asin": "B005JVP2NU",
     "name": "Casio A158WA Vintage Digital Watch",
-    "img": "https://m.media-amazon.com/images/I/71aRtipSZoL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/71aRtipSZoL._AC_SL1000_.jpg",
+    "q": "vintage digital watch"
    }
   ],
   "promoted": [
@@ -389,25 +428,29 @@
     "role": "Satin pajama set",
     "asin": "B089F1LJZ4",
     "name": "SWOMOG Women's Silk Satin Pajama Set",
-    "img": "https://m.media-amazon.com/images/I/711OF-X5ZFL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/711OF-X5ZFL._AC_SL1000_.jpg",
+    "q": "women's satin pajama set"
    },
    {
     "role": "Faux fur wrap",
     "asin": "B07JGRYNZM",
     "name": "Olbye Women's Faux Fur Shawl Wrap",
-    "img": "https://m.media-amazon.com/images/I/51IVHcR4WBL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/51IVHcR4WBL._AC_SL1000_.jpg",
+    "q": "women's faux fur shawl wrap"
    },
    {
     "role": "Glitter clutch",
     "asin": "B07J67B92V",
     "name": "Golden Glitter Pleated Evening Clutch",
-    "img": "https://m.media-amazon.com/images/I/81jrcWVDAvL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/81jrcWVDAvL._AC_SL1000_.jpg",
+    "q": "gold glitter evening clutch"
    },
    {
     "role": "Gold earrings",
     "asin": "B0D545WNXD",
     "name": "Chunky Gold Knot Statement Earrings",
-    "img": "https://m.media-amazon.com/images/I/61dgxbgEyXL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/61dgxbgEyXL._AC_SL1000_.jpg",
+    "q": "chunky gold statement earrings"
    }
   ],
   "promoted": [

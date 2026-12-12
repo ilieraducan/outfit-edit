@@ -1,7 +1,7 @@
 """Builds the Outfit Edit site from looks.json.
 Usage: python3 build.py   (run inside the repo folder; writes index.html + one page per look)
 """
-import json, html
+import json, html, urllib.parse
 
 TAG = 'backyardhom03-20'
 SITE = 'https://ilieraducan.github.io/outfit-edit/'
@@ -14,7 +14,7 @@ def page(title, desc, body, og=''):
 <meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}">{og}
 <link rel="stylesheet" href="style.css"></head><body>
 <header><a class="brand" href="./">The Outfit Edit</a></header>{body}
-<footer>#ad &middot; As an Amazon Associate I earn from qualifying purchases. Prices and availability can change &mdash; check the current price on Amazon.<br>&copy; 2026 The Outfit Edit &middot; <a href="https://www.pinterest.com/outfitedit_daily/">Follow us on Pinterest</a></footer></body></html>"""
+<footer>#ad &middot; As an Amazon Associate I earn from qualifying purchases. Product photos are style examples; links open Amazon search results for similar items in stock.<br>&copy; 2026 The Outfit Edit &middot; <a href="https://www.pinterest.com/outfitedit_daily/">Follow us on Pinterest</a></footer></body></html>"""
 
 def looks_grid(skip=None, limit=None):
     s = '<div class="looks">'
@@ -32,11 +32,12 @@ def looks_grid(skip=None, limit=None):
 for l in looks:
     cards = ''
     for it in l['items']:
-        url = f'https://www.amazon.com/dp/{it["asin"]}?tag={TAG}'
+        # Search link (user decision 12.12.2026): always shows in-stock items; no exact product, price or rating claims.
+        url = 'https://www.amazon.com/s?' + urllib.parse.urlencode({'k': it['q'], 'tag': TAG})
         cards += (f'<div class="card"><a href="{url}" rel="sponsored nofollow noopener" target="_blank">'
-                  f'<img src="{it["img"]}" alt="{html.escape(it["name"])}" loading="lazy"></a>'
-                  f'<div class="role">{html.escape(it["role"])}</div><p class="name">{html.escape(it["name"])}</p>'
-                  f'<a class="btn" href="{url}" rel="sponsored nofollow noopener" target="_blank">Shop on Amazon</a></div>')
+                  f'<img src="{it["img"]}" alt="{html.escape(it["role"])} style idea" loading="lazy"></a>'
+                  f'<div class="role">{html.escape(it["role"])}</div><p class="name">Similar styles on Amazon</p>'
+                  f'<a class="btn" href="{url}" rel="sponsored nofollow noopener" target="_blank">Shop similar on Amazon</a></div>')
     body = (f'<main><h1 style="text-align:center">{html.escape(l["name"])}</h1>'
             f'<p class="sub" style="text-align:center">{html.escape(l["lead"])}</p>'
             f'<img class="hero" src="{l["hero"]}" alt="{html.escape(l["alt"])}"><div class="grid">{cards}</div>'
@@ -45,7 +46,7 @@ for l in looks:
     open(f'{l["slug"]}.html', 'w').write(page(t, l['lead'], body, f'<meta property="og:image" content="{l["hero"]}">'))
 
 body = ('<main><h1 style="text-align:center">Affordable outfit ideas you can shop</h1>'
-        '<p class="sub" style="text-align:center">Pick a look, then shop every piece on Amazon in one tap.</p>'
+        '<p class="sub" style="text-align:center">Pick a look, then shop similar pieces on Amazon in one tap.</p>'
         f'<div style="height:20px"></div>{looks_grid()}</main>')
 open('index.html', 'w').write(page('The Outfit Edit | Affordable Outfit Ideas to Shop',
      "Affordable outfit ideas: winter, holiday party, travel, work and men's looks you can shop on Amazon.", body))
