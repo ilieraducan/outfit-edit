@@ -1,5 +1,41 @@
 [
  {
+  "slug": "his-new-years-eve",
+  "name": "His New Year's Eve",
+  "board": "New Year's Eve Outfits",
+  "lead": "A velvet blazer, a crisp black shirt and velvet loafers: an easy men's New Year's Eve party look that also works as a gift.",
+  "hero": "https://i.pinimg.com/originals/5b/a6/e9/5ba6e9ded930176607dffc9f611ed723.jpg",
+  "alt": "Men's New Year's Eve outfit collage: velvet blazer, black dress shirt, velvet loafers and a classic watch",
+  "pin_title": "Men's New Year's Eve Outfit Idea: Velvet Blazer + Black Shirt",
+  "pin_desc": "A sharp men's NYE party outfit: velvet blazer, black dress shirt, velvet loafers and a classic leather-strap watch.",
+  "date": "2026-12-15",
+  "promoted": [
+   "2026-12-15"
+  ],
+  "items": [
+   {
+    "role": "Velvet blazer",
+    "q": "men's velvet blazer",
+    "img": "https://images.unsplash.com/photo-1610312726541-0913012a2d00?w=900&fm=jpg&q=80"
+   },
+   {
+    "role": "Black dress shirt",
+    "q": "men's black slim fit dress shirt",
+    "img": "https://images.unsplash.com/photo-1688685567129-f9398bc90372?w=900&fm=jpg&q=80"
+   },
+   {
+    "role": "Velvet loafers",
+    "q": "men's black velvet loafers",
+    "img": "https://images.unsplash.com/photo-1784822041091-c827cb005dcd?w=900&fm=jpg&q=80"
+   },
+   {
+    "role": "Classic watch",
+    "q": "men's analog watch brown leather strap",
+    "img": "https://images.unsplash.com/photo-1557531365-e8b22d93dbd0?w=900&fm=jpg&q=80"
+   }
+  ]
+ },
+ {
   "slug": "cozy-winter-weekend",
   "name": "Cozy Winter Weekend",
   "board": "Winter Outfits",
