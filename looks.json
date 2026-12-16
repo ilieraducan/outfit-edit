@@ -1,5 +1,46 @@
 [
  {
+  "slug": "red-plaid-christmas",
+  "name": "Red Plaid Christmas",
+  "board": "Christmas Outfits",
+  "lead": "A festive Christmas Day outfit that feels cozy and polished: a red sweater, a plaid skirt, black knee-high boots, a velvet hair bow and gold huggie earrings. Perfect for Christmas dinner, a family party or church.",
+  "hero": "https://i.pinimg.com/originals/c2/de/88/c2de88b020ae6c4487abc68dfc76b3b3.jpg",
+  "alt": "Red plaid Christmas outfit collage: burgundy red sweater, plaid skirt with tights, black knee-high boots, black velvet hair bow and gold huggie earrings.",
+  "pin_title": "Christmas Outfit Ideas: Red Sweater, Plaid Skirt & Knee-High Boots",
+  "pin_desc": "A festive Christmas Day outfit for women: a red sweater, plaid skirt, black knee-high boots, a velvet hair bow and gold huggie earrings. Easy to wear to Christmas dinner, a family party or church, and every piece also makes a cute gift. Shop every piece at the link. Christmas outfit ideas, what to wear on Christmas Day, Christmas party outfit women, festive holiday outfit, red plaid outfit. #ad As an Amazon Associate I earn from qualifying purchases.",
+  "date": "2026-12-16",
+  "items": [
+   {
+    "role": "Red sweater",
+    "img": "https://images.unsplash.com/photo-1608984361471-ff566593088f?w=900&fm=jpg&q=80",
+    "q": "women's red crewneck sweater"
+   },
+   {
+    "role": "Plaid skirt",
+    "img": "https://images.unsplash.com/photo-1603289240360-1b9a75d9596b?w=900&fm=jpg&q=80",
+    "q": "women's plaid tartan midi skirt"
+   },
+   {
+    "role": "Knee-high boots",
+    "img": "https://images.unsplash.com/photo-1763661300203-aa3e2702f510?w=900&fm=jpg&q=80",
+    "q": "women's black knee high boots"
+   },
+   {
+    "role": "Velvet hair bow",
+    "img": "https://images.unsplash.com/photo-1791002598975-890efc064b27?w=900&fm=jpg&q=80",
+    "q": "black velvet hair bow clip"
+   },
+   {
+    "role": "Gold huggies",
+    "img": "https://images.unsplash.com/photo-1671644730555-916aa8d8157f?w=900&fm=jpg&q=80",
+    "q": "gold huggie hoop earrings"
+   }
+  ],
+  "promoted": [
+   "2026-12-16"
+  ]
+ },
+ {
   "slug": "last-minute-gifts-for-him",
   "name": "Last-Minute Gifts for Him",
   "board": "Last-Minute Christmas Gifts",
@@ -377,7 +418,8 @@
    "2026-12-02",
    "2026-12-04",
    "2026-12-09",
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-16"
   ]
  },
  {
