@@ -1,5 +1,46 @@
 [
  {
+  "slug": "silver-sparkle-nye",
+  "name": "Silver Sparkle NYE",
+  "board": "New Year's Eve Outfits",
+  "lead": "A silver sequin mini dress, an oversized black blazer and strappy silver heels: a sparkly, easy New Year's Eve party look.",
+  "hero": "https://i.pinimg.com/originals/bf/c4/15/bfc415548dc72c916faf057bd33dd55b.jpg",
+  "alt": "Women's New Year's Eve outfit collage: silver sequin mini dress, oversized black blazer, silver strappy heels, crystal drop earrings and a metallic clutch",
+  "pin_title": "Silver Sparkle New Year's Eve Outfit Idea: Sequin Mini Dress + Black Blazer",
+  "pin_desc": "A sparkly NYE party outfit for women: silver sequin mini dress, oversized black blazer, silver strappy heels, crystal drop earrings and a metallic clutch.",
+  "date": "2026-12-17",
+  "items": [
+   {
+    "role": "Sequin mini dress",
+    "q": "women's silver sequin mini dress",
+    "img": "https://images.unsplash.com/photo-1756698946567-573796591085?w=900&fm=jpg&q=80"
+   },
+   {
+    "role": "Oversized blazer",
+    "q": "women's oversized black blazer",
+    "img": "https://images.unsplash.com/photo-1779400202227-140d6b48a473?w=900&fm=jpg&q=80"
+   },
+   {
+    "role": "Silver strappy heels",
+    "q": "women's silver strappy heeled sandals",
+    "img": "https://images.unsplash.com/photo-1789110519500-00ec76088f81?w=900&fm=jpg&q=80"
+   },
+   {
+    "role": "Crystal drop earrings",
+    "q": "rhinestone crystal statement drop earrings",
+    "img": "https://images.unsplash.com/photo-1693213085235-ea6deadf8cee?w=900&fm=jpg&q=80"
+   },
+   {
+    "role": "Metallic clutch",
+    "q": "silver metallic evening clutch bag",
+    "img": "https://images.unsplash.com/photo-1752074209344-3772448ec4dd?w=900&fm=jpg&q=80"
+   }
+  ],
+  "promoted": [
+   "2026-12-17"
+  ]
+ },
+ {
   "slug": "red-plaid-christmas",
   "name": "Red Plaid Christmas",
   "board": "Christmas Outfits",
@@ -575,7 +616,8 @@
    "2026-12-05",
    "2026-12-07",
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-17"
   ]
  }
 ]
