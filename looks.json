@@ -1,5 +1,46 @@
 [
  {
+  "slug": "his-cozy-christmas",
+  "name": "His Cozy Christmas",
+  "board": "Christmas Outfits",
+  "lead": "A relaxed Christmas Day outfit for him: a cable knit sweater, a red plaid scarf, dark jeans, brown leather boots and a classic leather-strap watch. Perfect for Christmas dinner with family, a holiday get-together or a winter walk, and every piece makes a great gift for him.",
+  "hero": "https://i.pinimg.com/originals/f8/32/a8/f832a8c078d42f41265926e0bc5edf80.jpg",
+  "alt": "Men's cozy Christmas outfit collage: cable knit sweater, red plaid scarf, dark jeans, brown leather boots and a classic watch with a leather strap.",
+  "pin_title": "Christmas Outfit Ideas for Men: Cable Knit Sweater, Plaid Scarf & Boots",
+  "pin_desc": "A cozy Christmas outfit for men: a cable knit sweater, a red plaid scarf, dark jeans, brown leather boots and a classic leather-strap watch. Easy to wear to Christmas Day dinner, a family party or a winter walk, and each piece also works as a gift for him. Shop every piece at the link. Christmas outfit ideas, Christmas party outfit men, what to wear on Christmas Day, festive holiday outfit. #ad As an Amazon Associate I earn from qualifying purchases.",
+  "date": "2026-12-19",
+  "items": [
+   {
+    "role": "Cable knit sweater",
+    "img": "https://images.unsplash.com/photo-1758537698215-af1e35acb911?w=900&fm=jpg&q=80",
+    "q": "men's cable knit crewneck sweater"
+   },
+   {
+    "role": "Plaid scarf",
+    "img": "https://images.unsplash.com/photo-1772819516165-4cae39437476?w=900&fm=jpg&q=80",
+    "q": "men's red plaid winter scarf"
+   },
+   {
+    "role": "Dark jeans",
+    "img": "https://images.unsplash.com/photo-1589226849736-8d0e0c78e869?w=900&fm=jpg&q=80",
+    "q": "men's dark wash slim fit jeans"
+   },
+   {
+    "role": "Leather boots",
+    "img": "https://images.unsplash.com/photo-1449505278894-297fdb3edbc1?w=900&fm=jpg&q=80",
+    "q": "men's brown leather chukka boots"
+   },
+   {
+    "role": "Classic watch",
+    "img": "https://images.unsplash.com/photo-1557531365-e8b22d93dbd0?w=900&fm=jpg&q=80",
+    "q": "men's analog watch brown leather strap"
+   }
+  ],
+  "promoted": [
+   "2026-12-19"
+  ]
+ },
+ {
   "slug": "last-minute-gifts-for-her",
   "name": "Last-Minute Gifts for Her",
   "board": "Last-Minute Christmas Gifts",
@@ -155,7 +196,8 @@
    }
   ],
   "promoted": [
-   "2026-12-15"
+   "2026-12-15",
+   "2026-12-19"
   ]
  },
  {
