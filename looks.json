@@ -1,5 +1,46 @@
 [
  {
+  "slug": "champagne-satin-nye",
+  "name": "Champagne Satin NYE",
+  "board": "New Year's Eve Outfits",
+  "lead": "A champagne satin slip dress, a cozy faux fur jacket and gold strappy heels, finished with pearl drop earrings and a sparkly clutch: an elegant, warm New Year's Eve party look.",
+  "hero": "https://i.pinimg.com/originals/18/b7/4c/18b74c513f72cccc28c26a7de8bd25bd.jpg",
+  "alt": "Women's New Year's Eve outfit collage: champagne satin slip dress, grey faux fur jacket, gold strappy heels, pearl drop earrings and a sparkly clutch.",
+  "pin_title": "New Year's Eve Outfit Ideas: Champagne Satin Dress + Faux Fur Jacket",
+  "pin_desc": "A glam New Year's Eve outfit for women: a champagne satin slip dress, a cozy faux fur jacket, gold strappy heels, pearl drop earrings and a sparkly clutch. Elegant enough for a NYE party or New Year's dinner, and every piece also makes a lovely gift. Shop every piece at the link. New Year's Eve outfit ideas, NYE party outfit, New Years Eve outfits women, sparkly party outfit. #ad As an Amazon Associate I earn from qualifying purchases.",
+  "date": "2026-12-20",
+  "items": [
+   {
+    "role": "Satin slip dress",
+    "img": "https://images.unsplash.com/photo-1790862303828-da243b671d25?w=900&fm=jpg&q=80",
+    "q": "women's champagne satin slip dress"
+   },
+   {
+    "role": "Faux fur jacket",
+    "img": "https://images.unsplash.com/photo-1588613523533-656df85b8a35?w=900&fm=jpg&q=80",
+    "q": "women's faux fur cropped jacket"
+   },
+   {
+    "role": "Gold strappy heels",
+    "img": "https://images.unsplash.com/photo-1784821926301-400ec420e621?w=900&fm=jpg&q=80",
+    "q": "women's gold strappy heeled sandals"
+   },
+   {
+    "role": "Pearl drop earrings",
+    "img": "https://images.unsplash.com/photo-1682822749969-61a63203c501?w=900&fm=jpg&q=80",
+    "q": "gold pearl drop earrings"
+   },
+   {
+    "role": "Sparkly clutch",
+    "img": "https://images.unsplash.com/photo-1742626181963-1244929d2fdb?w=900&fm=jpg&q=80",
+    "q": "women's sparkly rhinestone evening clutch"
+   }
+  ],
+  "promoted": [
+   "2026-12-20"
+  ]
+ },
+ {
   "slug": "his-cozy-christmas",
   "name": "His Cozy Christmas",
   "board": "Christmas Outfits",
@@ -489,7 +530,8 @@
    "2026-12-07",
    "2026-12-10",
    "2026-12-12",
-   "2026-12-15"
+   "2026-12-15",
+   "2026-12-20"
   ]
  },
  {
