@@ -1,5 +1,46 @@
 [
  {
+  "slug": "classic-gifts-for-him",
+  "name": "Classic Gifts for Him",
+  "board": "Last-Minute Christmas Gifts",
+  "lead": "Classic last-minute Christmas gifts for the man who has everything: a leather weekender bag, a leather strap watch, a soft wool sweater, a herringbone flat cap and cozy suede slippers. Gift the whole set or pick his favorite.",
+  "hero": "https://i.pinimg.com/originals/e9/0a/9c/e90a9c4428753b4588a2009743846df7.jpg",
+  "alt": "Classic gifts for him collage: brown leather weekender bag, leather strap watch, stack of wool sweaters, herringbone flat cap and suede sheepskin slippers.",
+  "pin_title": "Last-Minute Gifts for Him Who Has Everything: Classic Christmas Gift Ideas",
+  "pin_desc": "Classic last-minute Christmas gifts for him who has everything: a leather weekender bag, a leather strap watch, a wool sweater, a herringbone flat cap and cozy suede slippers. Great for a husband, boyfriend, dad or brother. Shop every piece at the link. Last-minute gifts for him, gifts for him who has everything, Christmas gift ideas for men, gifts for husband, men's gift guide. #ad As an Amazon Associate I earn from qualifying purchases.",
+  "date": "2026-12-21",
+  "items": [
+   {
+    "role": "Leather weekender",
+    "img": "https://images.unsplash.com/photo-1525103504173-8dc1582c7430?w=900&fm=jpg&q=80",
+    "q": "men's leather weekender duffle bag"
+   },
+   {
+    "role": "Leather strap watch",
+    "img": "https://images.unsplash.com/photo-1612817159623-0399784fd0ce?w=900&fm=jpg&q=80",
+    "q": "men's leather strap watch"
+   },
+   {
+    "role": "Wool sweater",
+    "img": "https://images.unsplash.com/photo-1641642231157-0849081598a2?w=900&fm=jpg&q=80",
+    "q": "men's wool blend crewneck sweater"
+   },
+   {
+    "role": "Herringbone flat cap",
+    "img": "https://images.unsplash.com/photo-1789925941328-a7383161cde3?w=900&fm=jpg&q=80",
+    "q": "men's wool herringbone flat cap"
+   },
+   {
+    "role": "Suede slippers",
+    "img": "https://images.unsplash.com/photo-1790034552610-b82abce42a36?w=900&fm=jpg&q=80",
+    "q": "men's suede sheepskin lined moccasin slippers"
+   }
+  ],
+  "promoted": [
+   "2026-12-21"
+  ]
+ },
+ {
   "slug": "champagne-satin-nye",
   "name": "Champagne Satin NYE",
   "board": "New Year's Eve Outfits",
@@ -743,7 +784,8 @@
    "2026-12-07",
    "2026-12-12",
    "2026-12-13",
-   "2026-12-17"
+   "2026-12-17",
+   "2026-12-21"
   ]
  }
 ]
