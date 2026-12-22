@@ -1,5 +1,46 @@
 [
  {
+  "slug": "emerald-christmas-party",
+  "name": "Emerald Christmas Party",
+  "board": "Christmas Outfits",
+  "lead": "An elegant Christmas party outfit in festive emerald: a flowy green dress, a camel wool coat, black heels, pearl earrings and a gold clutch. Perfect for an office Christmas party, Christmas Eve dinner or a holiday night out, and every piece makes a lovely gift too.",
+  "hero": "https://i.pinimg.com/originals/88/b2/49/88b24995ec0d44ce5740a3dc95e59ea8.jpg",
+  "alt": "Emerald Christmas party outfit collage: emerald green dress, camel wool coat, black high heels, pearl earrings and a gold clutch bag.",
+  "pin_title": "Christmas Party Outfit Ideas for Women: Emerald Green Dress & Pearls",
+  "pin_desc": "A festive Christmas party outfit for women: an emerald green dress, a camel wool coat, black heels, pearl earrings and a gold clutch. Elegant for an office Christmas party, Christmas Eve dinner or a holiday night out, and every piece also makes a lovely gift. Shop every piece at the link. Christmas outfit ideas, Christmas party outfit women, what to wear on Christmas Day, festive holiday outfit, green Christmas dress. #ad As an Amazon Associate I earn from qualifying purchases.",
+  "date": "2026-12-22",
+  "items": [
+   {
+    "role": "Emerald green dress",
+    "img": "https://images.unsplash.com/photo-1609357605129-26f69add5d6e?w=900&fm=jpg&q=80",
+    "q": "women's emerald green long sleeve midi dress"
+   },
+   {
+    "role": "Camel wool coat",
+    "img": "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=900&fm=jpg&q=80",
+    "q": "women's camel wool blend belted coat"
+   },
+   {
+    "role": "Black heels",
+    "img": "https://images.unsplash.com/photo-1596703263926-eb0762ee17e4?w=900&fm=jpg&q=80",
+    "q": "women's black pointed toe pumps heels"
+   },
+   {
+    "role": "Pearl earrings",
+    "img": "https://images.unsplash.com/photo-1682822749969-61a63203c501?w=900&fm=jpg&q=80",
+    "q": "gold pearl drop earrings for women"
+   },
+   {
+    "role": "Gold clutch",
+    "img": "https://images.unsplash.com/photo-1765282946813-d9ccda14c415?w=900&fm=jpg&q=80",
+    "q": "women's gold evening clutch bag"
+   }
+  ],
+  "promoted": [
+   "2026-12-22"
+  ]
+ },
+ {
   "slug": "classic-gifts-for-him",
   "name": "Classic Gifts for Him",
   "board": "Last-Minute Christmas Gifts",
@@ -119,7 +160,8 @@
    }
   ],
   "promoted": [
-   "2026-12-19"
+   "2026-12-19",
+   "2026-12-22"
   ]
  },
  {
