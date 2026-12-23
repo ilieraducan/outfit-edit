@@ -1,5 +1,46 @@
 [
  {
+  "slug": "his-turtleneck-nye",
+  "name": "His Turtleneck NYE",
+  "board": "New Year's Eve Outfits",
+  "lead": "A sleek New Year's Eve outfit for men: a black turtleneck under a charcoal blazer, black tailored trousers, black leather Chelsea boots and a silver watch. Dressed up without a tie, perfect for a NYE party, dinner or a night out, and every piece makes a great gift for him too.",
+  "hero": "https://i.pinimg.com/originals/a0/c3/cb/a0c3cb02d55a0f6ff52e5fa43154b275.jpg",
+  "alt": "Men's New Year's Eve outfit collage: black turtleneck, charcoal blazer, black trousers, black leather Chelsea boots and a silver watch.",
+  "pin_title": "Men's New Year's Eve Outfit Ideas: Black Turtleneck + Charcoal Blazer",
+  "pin_desc": "A sleek New Year's Eve outfit for men: a black turtleneck under a charcoal blazer, black tailored trousers, black Chelsea boots and a silver watch. Sharp for a NYE party, dinner or a night out, and every piece makes a great gift for him too. Shop every piece at the link. New Years Eve outfits men, NYE party outfit, New Year's Eve outfit ideas, men's party outfit, turtleneck and blazer outfit. #ad As an Amazon Associate I earn from qualifying purchases.",
+  "date": "2026-12-23",
+  "items": [
+   {
+    "role": "Black turtleneck",
+    "img": "https://images.unsplash.com/photo-1709381183904-fecd40b11d64?w=900&fm=jpg&q=80",
+    "q": "men's black turtleneck sweater slim fit"
+   },
+   {
+    "role": "Charcoal blazer",
+    "img": "https://images.unsplash.com/photo-1622497170185-5d668f816a56?w=900&fm=jpg&q=80",
+    "q": "men's charcoal gray slim fit blazer"
+   },
+   {
+    "role": "Black trousers",
+    "img": "https://images.unsplash.com/photo-1618886614638-80e3c103d31a?w=900&fm=jpg&q=80",
+    "q": "men's black slim fit dress pants"
+   },
+   {
+    "role": "Chelsea boots",
+    "img": "https://images.unsplash.com/photo-1534233812932-59b8fa1b780c?w=900&fm=jpg&q=80",
+    "q": "men's black leather chelsea boots"
+   },
+   {
+    "role": "Silver watch",
+    "img": "https://images.unsplash.com/photo-1629581678313-36cf745a9af9?w=900&fm=jpg&q=80",
+    "q": "men's silver stainless steel chronograph watch"
+   }
+  ],
+  "promoted": [
+   "2026-12-23"
+  ]
+ },
+ {
   "slug": "emerald-christmas-party",
   "name": "Emerald Christmas Party",
   "board": "Christmas Outfits",
@@ -336,7 +377,8 @@
   "date": "2026-12-15",
   "promoted": [
    "2026-12-15",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-23"
   ],
   "items": [
    {
