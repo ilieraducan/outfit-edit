@@ -1,5 +1,46 @@
 [
  {
+  "slug": "stocking-stuffers-for-her",
+  "name": "Stocking Stuffers for Her",
+  "board": "Stocking Stuffers for Her",
+  "lead": "Small, cozy stocking stuffers for her that still feel special: soft socks, satin scrunchies, a claw clip, knit gloves and a dainty gold necklace. Easy last-minute Christmas gifts for your wife, girlfriend, mom, sister or best friend.",
+  "hero": "https://i.pinimg.com/originals/bd/6c/a7/bd6ca752587cb08d04721a88c40987e2.jpg",
+  "alt": "Stocking stuffers for her collage: colorful cozy socks, satin scrunchies, a tortoiseshell claw clip, grey knit gloves and a gold pendant necklace.",
+  "pin_title": "Stocking Stuffers for Her: Last-Minute Christmas Gift Ideas for Women",
+  "pin_desc": "Cute stocking stuffers for her that still arrive in time: cozy socks, satin scrunchies, a claw clip, soft knit gloves and a dainty gold necklace. Easy last-minute Christmas gifts for your wife, girlfriend, mom, sister or best friend. Shop every piece at the link. Stocking stuffers for her, last-minute gifts for her, Christmas gift ideas for women, small gifts for her, cozy gifts for women. #ad As an Amazon Associate I earn from qualifying purchases.",
+  "date": "2026-12-24",
+  "items": [
+   {
+    "role": "Cozy socks",
+    "img": "https://images.unsplash.com/photo-1615486364462-ef6363adbc18?w=900&fm=jpg&q=80",
+    "q": "women's cozy crew socks gift set"
+   },
+   {
+    "role": "Satin scrunchies",
+    "img": "https://images.unsplash.com/photo-1630081757603-a46d414be089?w=900&fm=jpg&q=80",
+    "q": "satin silk scrunchies set women"
+   },
+   {
+    "role": "Claw clip",
+    "img": "https://images.unsplash.com/photo-1635423760085-e10fceef0756?w=900&fm=jpg&q=80",
+    "q": "tortoise shell large hair claw clip"
+   },
+   {
+    "role": "Knit gloves",
+    "img": "https://images.unsplash.com/photo-1733652220367-367b63bd68fb?w=900&fm=jpg&q=80",
+    "q": "women's knit touchscreen winter gloves"
+   },
+   {
+    "role": "Gold necklace",
+    "img": "https://images.unsplash.com/photo-1783541507490-edb026e2a961?w=900&fm=jpg&q=80",
+    "q": "dainty gold pendant necklace women"
+   }
+  ],
+  "promoted": [
+   "2026-12-24"
+  ]
+ },
+ {
   "slug": "his-turtleneck-nye",
   "name": "His Turtleneck NYE",
   "board": "New Year's Eve Outfits",
@@ -362,7 +403,8 @@
   ],
   "promoted": [
    "2026-12-15",
-   "2026-12-19"
+   "2026-12-19",
+   "2026-12-24"
   ]
  },
  {
