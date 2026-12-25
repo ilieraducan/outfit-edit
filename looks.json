@@ -1,5 +1,46 @@
 [
  {
+  "slug": "sequin-blazer-nye",
+  "name": "Sequin Blazer NYE",
+  "board": "New Year's Eve Outfits",
+  "lead": "A sparkly New Year's Eve outfit: a silver sequin blazer over a black cami top, faux leather pants, black pointed pumps and gold hoop earrings. Glam but easy to wear for a NYE party, dinner or a night out, and every piece makes a lovely gift too.",
+  "hero": "https://i.pinimg.com/originals/88/a2/aa/88a2aaec1021a418453bc09a65cfa0fa.jpg",
+  "alt": "Women's New Year's Eve outfit collage: silver sequin blazer, black cami top, faux leather pants, black pointed pumps and gold hoop earrings.",
+  "pin_title": "New Year's Eve Outfit Ideas: Sequin Blazer + Faux Leather Pants",
+  "pin_desc": "A sparkly New Year's Eve outfit idea: a silver sequin blazer over a black cami top, faux leather pants, black pointed pumps and gold hoop earrings. Glam but easy to wear for a NYE party, dinner or a night out, and every piece makes a lovely gift too. Shop every piece at the link. New Year's Eve outfit ideas, NYE party outfit, New Years Eve outfits women, sparkly party outfit, sequin blazer outfit. #ad As an Amazon Associate I earn from qualifying purchases.",
+  "date": "2026-12-25",
+  "items": [
+   {
+    "role": "Sequin blazer",
+    "img": "https://images.unsplash.com/photo-1576825782124-93b9862e41cb?w=900&fm=jpg&q=80",
+    "q": "women's silver sequin blazer"
+   },
+   {
+    "role": "Black cami top",
+    "img": "https://images.unsplash.com/photo-1782317875190-2bcdcecea2d0?w=900&fm=jpg&q=80",
+    "q": "women's black satin cami top"
+   },
+   {
+    "role": "Faux leather pants",
+    "img": "https://images.unsplash.com/photo-1563718041466-a882656cc13c?w=900&fm=jpg&q=80",
+    "q": "women's black faux leather pants high waisted"
+   },
+   {
+    "role": "Black pumps",
+    "img": "https://images.unsplash.com/photo-1618274158630-bc47a614b3a5?w=900&fm=jpg&q=80",
+    "q": "women's black pointed toe pumps"
+   },
+   {
+    "role": "Gold hoop earrings",
+    "img": "https://images.unsplash.com/photo-1708220040824-b273dd0a17cc?w=900&fm=jpg&q=80",
+    "q": "women's chunky gold hoop earrings"
+   }
+  ],
+  "promoted": [
+   "2026-12-25"
+  ]
+ },
+ {
   "slug": "stocking-stuffers-for-her",
   "name": "Stocking Stuffers for Her",
   "board": "Stocking Stuffers for Her",
@@ -547,7 +588,8 @@
    "2026-12-03",
    "2026-12-06",
    "2026-12-10",
-   "2026-12-15"
+   "2026-12-15",
+   "2026-12-25"
   ]
  },
  {
