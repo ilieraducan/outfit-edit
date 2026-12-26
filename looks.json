@@ -1,5 +1,46 @@
 [
  {
+  "slug": "sparkly-jumpsuit-nye",
+  "name": "Sparkly Jumpsuit NYE",
+  "board": "New Year's Eve Outfits",
+  "lead": "A sparkly New Year's Eve outfit: a shimmering jumpsuit with a sharp black blazer, sparkly bow heels, crystal drop earrings and a gold evening bag. One easy piece that feels glam for a NYE party, dinner or the countdown, and every piece makes a lovely gift too.",
+  "hero": "https://i.pinimg.com/originals/ff/69/34/ff693481a911c94add1c17964cef5ee7.jpg",
+  "alt": "Women's New Year's Eve outfit collage: sparkly jumpsuit, black blazer, sparkly bow heels, crystal drop earrings and a gold evening bag.",
+  "pin_title": "New Year's Eve Outfit Ideas: Sparkly Jumpsuit + Black Blazer",
+  "pin_desc": "A sparkly New Year's Eve outfit idea: a shimmering jumpsuit with a sharp black blazer, sparkly bow heels, crystal drop earrings and a gold evening bag. One easy piece that feels glam for a NYE party, dinner or the countdown. Shop every piece at the link. New Year's Eve outfit ideas, NYE party outfit, New Years Eve outfits women, sparkly party outfit, jumpsuit outfit. #ad As an Amazon Associate I earn from qualifying purchases.",
+  "date": "2026-12-26",
+  "items": [
+   {
+    "role": "Sparkly jumpsuit",
+    "img": "https://images.unsplash.com/photo-1779398646153-0f0e014764b3?w=900&fm=jpg&q=80",
+    "q": "women's sparkly sequin jumpsuit"
+   },
+   {
+    "role": "Black blazer",
+    "img": "https://images.unsplash.com/photo-1779400202227-140d6b48a473?w=900&fm=jpg&q=80",
+    "q": "women's black oversized blazer"
+   },
+   {
+    "role": "Sparkly bow heels",
+    "img": "https://images.unsplash.com/photo-1769787147452-921f573829bd?w=900&fm=jpg&q=80",
+    "q": "women's rhinestone bow heels"
+   },
+   {
+    "role": "Crystal drop earrings",
+    "img": "https://images.unsplash.com/photo-1573717008136-5a9f0820e8bf?w=900&fm=jpg&q=80",
+    "q": "women's crystal drop earrings"
+   },
+   {
+    "role": "Gold evening bag",
+    "img": "https://images.unsplash.com/photo-1784450691236-d970d91b58a9?w=900&fm=jpg&q=80",
+    "q": "women's gold evening clutch bag"
+   }
+  ],
+  "promoted": [
+   "2026-12-26"
+  ]
+ },
+ {
   "slug": "sequin-blazer-nye",
   "name": "Sequin Blazer NYE",
   "board": "New Year's Eve Outfits",
@@ -119,7 +160,8 @@
    }
   ],
   "promoted": [
-   "2026-12-23"
+   "2026-12-23",
+   "2026-12-26"
   ]
  },
  {
