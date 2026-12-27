@@ -1,5 +1,46 @@
 [
  {
+  "slug": "his-black-tie-nye",
+  "name": "His Black Tie NYE",
+  "board": "New Year's Eve Outfits",
+  "lead": "A black tie New Year's Eve outfit for men: a classic black tuxedo jacket, a crisp white dress shirt, a black satin bow tie, polished black dress shoes and gold cufflinks for a little shine at midnight. Sharp for a NYE party, gala or countdown dinner, and every piece makes a great gift too.",
+  "hero": "https://i.pinimg.com/originals/9d/7b/98/9d7b98404112fa1b9ab439525bcbd078.jpg",
+  "alt": "Men's New Year's Eve outfit collage: black tuxedo jacket, white dress shirt, black bow tie, black dress shoes and gold cufflinks.",
+  "pin_title": "New Year's Eve Outfit Ideas for Men: Black Tie Tuxedo Look",
+  "pin_desc": "A black tie New Year's Eve outfit for men: a classic black tuxedo jacket, a crisp white dress shirt, a black satin bow tie, polished black dress shoes and gold cufflinks for a little shine at midnight. Sharp for a NYE party, gala or countdown dinner, and the pieces make great gifts too. Shop every piece at the link. New Year's Eve outfit ideas, NYE party outfit, New Years Eve outfits men, black tie outfit men, men's formal outfit. #ad As an Amazon Associate I earn from qualifying purchases.",
+  "date": "2026-12-27",
+  "items": [
+   {
+    "role": "Tuxedo jacket",
+    "img": "https://images.unsplash.com/photo-1796127769579-9e6b17933d6c?w=900&fm=jpg&q=80",
+    "q": "men's black tuxedo jacket"
+   },
+   {
+    "role": "White dress shirt",
+    "img": "https://images.unsplash.com/photo-1603252109612-24fa03d145c8?w=900&fm=jpg&q=80",
+    "q": "men's white tuxedo dress shirt"
+   },
+   {
+    "role": "Black bow tie",
+    "img": "https://images.unsplash.com/photo-1610599905000-a8093ff22a55?w=900&fm=jpg&q=80",
+    "q": "men's black satin bow tie"
+   },
+   {
+    "role": "Black dress shoes",
+    "img": "https://images.unsplash.com/photo-1668069226492-508742b03147?w=900&fm=jpg&q=80",
+    "q": "men's black patent leather dress shoes"
+   },
+   {
+    "role": "Gold cufflinks",
+    "img": "https://images.unsplash.com/photo-1685392024138-36e7aade79f7?w=900&fm=jpg&q=80",
+    "q": "men's gold cufflinks"
+   }
+  ],
+  "promoted": [
+   "2026-12-27"
+  ]
+ },
+ {
   "slug": "sparkly-jumpsuit-nye",
   "name": "Sparkly Jumpsuit NYE",
   "board": "New Year's Eve Outfits",
@@ -892,7 +933,8 @@
    "2026-12-06",
    "2026-12-09",
    "2026-12-10",
-   "2026-12-15"
+   "2026-12-15",
+   "2026-12-27"
   ]
  },
  {
