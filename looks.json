@@ -1,5 +1,46 @@
 [
  {
+  "slug": "gold-pleated-skirt-nye",
+  "name": "Gold Pleated Skirt NYE",
+  "board": "New Year's Eve Outfits",
+  "lead": "A New Year's Eve outfit that shines without trying too hard: a gold metallic pleated midi skirt, a sleek black cami top, pointed black heels, rhinestone drop earrings and a sparkly evening clutch. Perfect for a NYE party, a countdown dinner or a cocktail night, and every piece makes a lovely gift too.",
+  "hero": "https://i.pinimg.com/originals/ab/9c/9b/ab9c9b0f90ae26680fb6749ff79e8bd9.jpg",
+  "alt": "Women's New Year's Eve outfit collage: gold metallic pleated midi skirt, black cami top, black pointed heels, rhinestone drop earrings and a sparkly gold clutch.",
+  "pin_title": "New Year's Eve Outfit Ideas: Gold Pleated Skirt & Black Cami",
+  "pin_desc": "A New Year's Eve outfit that shines without trying too hard: a gold metallic pleated midi skirt, a sleek black cami top, pointed black heels, rhinestone drop earrings and a sparkly evening clutch. Perfect for a NYE party, countdown dinner or cocktail night. Shop every piece at the link. New Year's Eve outfit ideas, NYE party outfit, New Years Eve outfits women, sparkly party outfit, gold skirt outfit. #ad As an Amazon Associate I earn from qualifying purchases.",
+  "date": "2026-12-28",
+  "items": [
+   {
+    "role": "Gold pleated skirt",
+    "img": "https://images.unsplash.com/photo-1745315786452-6a32d8e1e48c?w=900&fm=jpg&q=80",
+    "q": "women's gold metallic pleated midi skirt"
+   },
+   {
+    "role": "Black cami top",
+    "img": "https://images.unsplash.com/photo-1782317875190-2bcdcecea2d0?w=900&fm=jpg&q=80",
+    "q": "women's black satin cami top"
+   },
+   {
+    "role": "Black pumps",
+    "img": "https://images.unsplash.com/photo-1712512343634-f64161d3daa6?w=900&fm=jpg&q=80",
+    "q": "women's black pointed toe pumps"
+   },
+   {
+    "role": "Rhinestone earrings",
+    "img": "https://images.unsplash.com/photo-1693213085235-ea6deadf8cee?w=900&fm=jpg&q=80",
+    "q": "rhinestone drop earrings for women"
+   },
+   {
+    "role": "Sparkly clutch",
+    "img": "https://images.unsplash.com/photo-1742626181963-1244929d2fdb?w=900&fm=jpg&q=80",
+    "q": "women's rhinestone tassel evening clutch"
+   }
+  ],
+  "promoted": [
+   "2026-12-28"
+  ]
+ },
+ {
   "slug": "his-black-tie-nye",
   "name": "His Black Tie NYE",
   "board": "New Year's Eve Outfits",
@@ -988,7 +1029,8 @@
    "2026-12-04",
    "2026-12-05",
    "2026-12-11",
-   "2026-12-15"
+   "2026-12-15",
+   "2026-12-28"
   ]
  },
  {
