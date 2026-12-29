@@ -1,5 +1,46 @@
 [
  {
+  "slug": "red-velvet-nye",
+  "name": "Red Velvet NYE",
+  "board": "New Year's Eve Outfits",
+  "lead": "A New Year's Eve outfit with classic glamour: a red velvet party dress, a cozy faux fur coat, black heels, sparkly statement earrings and a beaded evening clutch. Made for a NYE party, a countdown dinner or a festive night out, and every piece doubles as a lovely gift.",
+  "hero": "https://i.pinimg.com/originals/a7/f9/ab/a7f9abd5de20d9f9b9df1637a336edd9.jpg",
+  "alt": "Women's New Year's Eve outfit collage: red velvet dress, faux fur coat, black heels, sparkly statement earrings and a beaded evening clutch.",
+  "pin_title": "New Year's Eve Outfit Ideas: Red Velvet Dress & Faux Fur Coat",
+  "pin_desc": "Ring in the new year in red velvet: a red velvet party dress, a cozy faux fur coat, black heels, sparkly statement earrings and a beaded evening clutch. Perfect for a NYE party, countdown dinner or night out. Shop every piece at the link. New Year's Eve outfit ideas, NYE party outfit, New Years Eve outfits women, sparkly party outfit, red dress outfit. #ad As an Amazon Associate I earn from qualifying purchases.",
+  "date": "2026-12-29",
+  "items": [
+   {
+    "role": "Red velvet dress",
+    "img": "https://images.unsplash.com/photo-1783828878083-c2c11f22e9ae?w=900&fm=jpg&q=80",
+    "q": "women's red velvet party dress"
+   },
+   {
+    "role": "Faux fur coat",
+    "img": "https://images.unsplash.com/photo-1783888875381-c657398cfcb2?w=900&fm=jpg&q=80",
+    "q": "women's faux fur coat"
+   },
+   {
+    "role": "Velvet heels",
+    "img": "https://images.unsplash.com/photo-1770419252709-322eb8d259b4?w=900&fm=jpg&q=80",
+    "q": "women's black velvet pumps"
+   },
+   {
+    "role": "Statement earrings",
+    "img": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=900&fm=jpg&q=80",
+    "q": "rhinestone statement drop earrings for women"
+   },
+   {
+    "role": "Sparkly clutch",
+    "img": "https://images.unsplash.com/photo-1742626181959-f6442aea029b?w=900&fm=jpg&q=80",
+    "q": "women's beaded sparkly evening clutch"
+   }
+  ],
+  "promoted": [
+   "2026-12-29"
+  ]
+ },
+ {
   "slug": "gold-pleated-skirt-nye",
   "name": "Gold Pleated Skirt NYE",
   "board": "New Year's Eve Outfits",
@@ -284,7 +325,8 @@
    }
   ],
   "promoted": [
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-29"
   ]
  },
  {
