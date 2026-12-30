@@ -1,5 +1,46 @@
 [
  {
+  "slug": "his-leather-jacket-nye",
+  "name": "His Leather Jacket NYE",
+  "board": "New Year's Eve Outfits",
+  "lead": "A sharp, easy New Year's Eve outfit for men: a black leather jacket over a wine dress shirt, black slim jeans, suede chukka boots and a gold watch. Made for a NYE party, a bar countdown or a night out in the city, and every piece doubles as a great gift.",
+  "hero": "https://i.pinimg.com/originals/d3/c5/2b/d3c52bf23b110a12e11e6f970e0d1d4b.jpg",
+  "alt": "Men's New Year's Eve outfit collage: black leather jacket, wine dress shirt, black slim jeans, suede chukka boots and a gold watch.",
+  "pin_title": "New Year's Eve Outfit Ideas for Men: Leather Jacket & Wine Shirt",
+  "pin_desc": "A sharp, easy New Year's Eve outfit for men: a black leather jacket, a wine dress shirt, black slim jeans, suede chukka boots and a gold watch. Perfect for a NYE party, a bar countdown or a night out in the city, and every piece makes a great gift too. Shop every piece at the link. New Year's Eve outfit ideas, NYE party outfit, New Years Eve outfits men, men's night out outfit, leather jacket outfit men. #ad As an Amazon Associate I earn from qualifying purchases.",
+  "date": "2026-12-30",
+  "items": [
+   {
+    "role": "Leather jacket",
+    "img": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=900&fm=jpg&q=80",
+    "q": "men's black faux leather moto jacket"
+   },
+   {
+    "role": "Wine dress shirt",
+    "img": "https://images.unsplash.com/photo-1602810318660-d2c46b750f88?w=900&fm=jpg&q=80",
+    "q": "men's burgundy slim fit dress shirt"
+   },
+   {
+    "role": "Black slim jeans",
+    "img": "https://images.unsplash.com/photo-1718252540617-6ecda2b56b57?w=900&fm=jpg&q=80",
+    "q": "men's black slim fit stretch jeans"
+   },
+   {
+    "role": "Suede boots",
+    "img": "https://images.unsplash.com/photo-1785711249106-e81408434ab3?w=900&fm=jpg&q=80",
+    "q": "men's suede chukka boots"
+   },
+   {
+    "role": "Gold watch",
+    "img": "https://images.unsplash.com/photo-1772949400077-914e2887fe9b?w=900&fm=jpg&q=80",
+    "q": "men's gold stainless steel watch black dial"
+   }
+  ],
+  "promoted": [
+   "2026-12-30"
+  ]
+ },
+ {
   "slug": "red-velvet-nye",
   "name": "Red Velvet NYE",
   "board": "New Year's Eve Outfits",
@@ -491,7 +532,8 @@
    }
   ],
   "promoted": [
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-30"
   ]
  },
  {
