@@ -1,5 +1,46 @@
 [
  {
+  "slug": "feather-trim-nye",
+  "name": "Feather Trim NYE",
+  "board": "New Year's Eve Outfits",
+  "lead": "A glam New Year's Eve outfit for women: a black feather trim mini dress under a long black coat, glitter bow heels, crystal drop earrings and a sleek black clutch. Made for a NYE party, a midnight countdown or a night out in the city, and every piece doubles as a great gift.",
+  "hero": "https://i.pinimg.com/originals/87/e2/b5/87e2b537893e4e405ca9cd5c82f5d724.jpg",
+  "alt": "Women's New Year's Eve outfit collage: black feather trim mini dress, long black coat, glitter bow heels, crystal drop earrings and a black clutch.",
+  "pin_title": "New Year's Eve Outfit Ideas: Black Feather Trim Dress & Glitter Heels",
+  "pin_desc": "A glam New Year's Eve outfit for women: a black feather trim mini dress, a long black coat, glitter bow heels, crystal drop earrings and a black evening clutch. Perfect for a NYE party, a midnight countdown or a night out in the city. Shop every piece at the link. New Year's Eve outfit ideas, NYE party outfit, New Years Eve outfits women, feather dress outfit, sparkly party outfit. #ad As an Amazon Associate I earn from qualifying purchases.",
+  "date": "2026-12-31",
+  "items": [
+   {
+    "role": "Feather trim dress",
+    "img": "https://images.unsplash.com/photo-1779399136580-1d390bd4acaa?w=900&fm=jpg&q=80",
+    "q": "women's black feather trim mini dress"
+   },
+   {
+    "role": "Long black coat",
+    "img": "https://images.unsplash.com/photo-1787172234138-fd16a1c377d3?w=900&fm=jpg&q=80",
+    "q": "women's long black wool blend coat"
+   },
+   {
+    "role": "Glitter bow heels",
+    "img": "https://images.unsplash.com/photo-1795677785470-e815eef2b641?w=900&fm=jpg&q=80",
+    "q": "women's glitter bow heels"
+   },
+   {
+    "role": "Crystal earrings",
+    "img": "https://images.unsplash.com/photo-1535632787350-4e68ef0ac584?w=900&fm=jpg&q=80",
+    "q": "women's crystal drop earrings"
+   },
+   {
+    "role": "Black clutch",
+    "img": "https://images.unsplash.com/photo-1795194878989-24acd1dc3bc5?w=900&fm=jpg&q=80",
+    "q": "women's black satin evening clutch"
+   }
+  ],
+  "promoted": [
+   "2026-12-31"
+  ]
+ },
+ {
   "slug": "his-leather-jacket-nye",
   "name": "His Leather Jacket NYE",
   "board": "New Year's Eve Outfits",
@@ -491,7 +532,8 @@
   ],
   "promoted": [
    "2026-12-19",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-31"
   ]
  },
  {
