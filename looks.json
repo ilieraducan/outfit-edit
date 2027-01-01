@@ -1,5 +1,46 @@
 [
  {
+  "slug": "camel-coat-workday",
+  "name": "Camel Coat Workday",
+  "board": "Winter Outfits",
+  "lead": "A polished winter work outfit for women: a camel wool coat over a cream turtleneck sweater, black tailored trousers, black leather ankle boots and a cognac leather tote. Warm enough for January commutes and chic enough for the office, from Monday meetings to after-work dinners.",
+  "hero": "https://i.pinimg.com/originals/02/93/45/0293455d6b19a11a6e201d8feadd6a99.jpg",
+  "alt": "Women's winter work outfit collage: camel wool coat, cream turtleneck sweater, black tailored trousers, black leather ankle boots and a brown leather tote bag.",
+  "pin_title": "Winter Work Outfit Ideas: Camel Coat & Cream Turtleneck",
+  "pin_desc": "A polished winter work outfit for women: a camel wool coat over a cream turtleneck sweater, black tailored trousers, black leather ankle boots and a cognac leather tote. Warm enough for January commutes and chic enough for the office. Shop every piece at the link. Winter work outfits women, camel coat outfit, business casual winter outfit, office outfit ideas, winter outfit ideas. #ad As an Amazon Associate I earn from qualifying purchases.",
+  "date": "2027-01-01",
+  "items": [
+   {
+    "role": "Camel wool coat",
+    "img": "https://images.unsplash.com/photo-1539533113208-f6df8cc8b543?w=900&fm=jpg&q=80",
+    "q": "women's camel wool blend belted coat"
+   },
+   {
+    "role": "Cream turtleneck",
+    "img": "https://images.unsplash.com/photo-1687275161342-8699c61e4364?w=900&fm=jpg&q=80",
+    "q": "women's cream ribbed turtleneck sweater"
+   },
+   {
+    "role": "Tailored trousers",
+    "img": "https://images.unsplash.com/photo-1761726065663-6e550c25a6ef?w=900&fm=jpg&q=80",
+    "q": "women's black high waisted tailored trousers"
+   },
+   {
+    "role": "Ankle boots",
+    "img": "https://images.unsplash.com/photo-1605732440685-d0654d81aa30?w=900&fm=jpg&q=80",
+    "q": "women's black leather ankle boots block heel"
+   },
+   {
+    "role": "Leather tote",
+    "img": "https://images.unsplash.com/photo-1624687943971-e86af76d57de?w=900&fm=jpg&q=80",
+    "q": "women's brown leather work tote bag"
+   }
+  ],
+  "promoted": [
+   "2027-01-01"
+  ]
+ },
+ {
   "slug": "feather-trim-nye",
   "name": "Feather Trim NYE",
   "board": "New Year's Eve Outfits",
@@ -883,7 +924,8 @@
    }
   ],
   "promoted": [
-   "2026-12-06"
+   "2026-12-06",
+   "2027-01-01"
   ]
  },
  {
