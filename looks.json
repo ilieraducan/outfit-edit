@@ -1,5 +1,46 @@
 [
  {
+  "slug": "fair-isle-snow-day",
+  "name": "Fair Isle Snow Day",
+  "board": "Winter Outfits",
+  "lead": "A cozy snow day outfit for women: an oversized olive puffer coat over a burgundy Fair Isle sweater, fleece-lined black leggings, lace-up winter boots and knit mittens. Warm, easy and made for January walks, sledding afternoons and weekend coffee runs.",
+  "hero": "https://i.pinimg.com/originals/7d/7c/ee/7d7cee04374b3cf56ea930126769798b.jpg",
+  "alt": "Women's cozy winter outfit collage: olive puffer coat, burgundy Fair Isle sweater, black fleece-lined leggings, lace-up winter boots and red knit mittens.",
+  "pin_title": "Cozy Winter Outfit Ideas: Fair Isle Sweater & Puffer Coat",
+  "pin_desc": "A cozy snow day outfit for women: an oversized olive puffer coat over a burgundy Fair Isle sweater, fleece-lined black leggings, lace-up winter boots and knit mittens. Warm, easy and made for January walks and weekend coffee runs. Shop every piece at the link. Winter outfit ideas, cozy winter outfits women, snow day outfit, cold weather outfit, Fair Isle sweater outfit. #ad As an Amazon Associate I earn from qualifying purchases.",
+  "date": "2027-01-02",
+  "items": [
+   {
+    "role": "Puffer coat",
+    "img": "https://images.unsplash.com/photo-1614079290101-0c2181ac8ea3?w=900&fm=jpg&q=80",
+    "q": "women's oversized hooded puffer coat olive"
+   },
+   {
+    "role": "Fair Isle sweater",
+    "img": "https://images.unsplash.com/photo-1759056911301-59c6f138e397?w=900&fm=jpg&q=80",
+    "q": "women's fair isle crewneck sweater"
+   },
+   {
+    "role": "Fleece leggings",
+    "img": "https://images.unsplash.com/photo-1789111161057-90c5ce12dc21?w=900&fm=jpg&q=80",
+    "q": "women's fleece lined leggings high waisted black"
+   },
+   {
+    "role": "Winter boots",
+    "img": "https://images.unsplash.com/photo-1520718458542-6208153eb61a?w=900&fm=jpg&q=80",
+    "q": "women's waterproof lace up winter boots"
+   },
+   {
+    "role": "Knit mittens",
+    "img": "https://images.unsplash.com/photo-1771766355697-da69c0432a1f?w=900&fm=jpg&q=80",
+    "q": "women's fair isle knit mittens fleece lined"
+   }
+  ],
+  "promoted": [
+   "2027-01-02"
+  ]
+ },
+ {
   "slug": "camel-coat-workday",
   "name": "Camel Coat Workday",
   "board": "Winter Outfits",
@@ -825,7 +866,8 @@
    }
   ],
   "promoted": [
-   "2026-12-07"
+   "2026-12-07",
+   "2027-01-02"
   ]
  },
  {
